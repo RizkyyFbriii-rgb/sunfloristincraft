@@ -139,4 +139,5 @@ adm_head('Penukaran & Pengembalian','returns');?>
  <p class=adnote>Persetujuan retur <b>mengembalikan stok</b> dan selalu tercatat di riwayat stok (jejak bisa ditelusuri). Nilai retur disetujui otomatis menjadi <b>pengurang</b> pada Laporan Penjualan &amp; Keuntungan agar pendapatan tidak menggelembung.</p>
  <?php }?>
 </div>
+<script src="<?=B?>/assets/admin.js"></script>
 <?php adm_foot();

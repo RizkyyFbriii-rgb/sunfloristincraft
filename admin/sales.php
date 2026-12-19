@@ -170,4 +170,5 @@ adm_head('Laporan Penjualan','sales');?>
  <?php }?>
 </div>
 
+<script src="<?=B?>/assets/admin.js"></script>
 <?php adm_foot();

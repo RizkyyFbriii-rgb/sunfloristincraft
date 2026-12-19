@@ -193,4 +193,5 @@ adm_head('Dashboard','index');?>
  </div>
 </div>
 
+<script src="<?=B?>/assets/admin.js"></script>
 <?php adm_foot();

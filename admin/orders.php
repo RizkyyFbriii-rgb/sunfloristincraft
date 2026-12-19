@@ -195,4 +195,5 @@ adm_head('Pesanan & Pembayaran','orders');?>
  <?php }?>
 </div>
 
+<script src="<?=B?>/assets/admin.js"></script>
 <?php adm_foot();

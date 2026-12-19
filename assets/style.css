@@ -524,7 +524,7 @@ a.olink:hover{text-decoration:underline}
 /* --- print: ekspor PDF bersih --- */
 @media print{
  body{background:#fff}
- .side,.topbar,.ptabs,.pageacts,.adfilter,.ico,.rowacts,.mini,form .btn,.pager{display:none!important}
+ .adm-burger,.sbackdrop,.s_close,.side,.topbar,.ptabs,.pageacts,.adfilter,.ico,.rowacts,.mini,form .btn,.pager{display:none!important}
  .adm{display:block;padding:0}
  .content{padding:0}
  .card,.pagehead,.stats .st{box-shadow:none;border:1px solid #e6e2f5;break-inside:avoid}
@@ -555,15 +555,8 @@ a.olink:hover{text-decoration:underline}
  .pagehead{padding:15px 16px}
  .adtable{font-size:12.5px}
  .adtable th,.adtable td{padding:9px 8px}
- /* sidebar jadi bar menu horizontal — mencegah tabrakan dengan konten */
+ /* sidebar TIDAK lagi menjadi bar chip — lihat blok DRAWER (Tahap 5) di akhir file */
  .adm{flex-direction:column;align-items:stretch;padding:12px;gap:12px}
- .side{width:100%;min-height:0;position:static;border-radius:20px;padding:10px 12px;
-  display:flex;flex-wrap:wrap;align-items:center;gap:6px;box-shadow:none}
- .side .brand{padding:2px 8px 2px 4px;font-size:17px}
- .side .slabel{display:none}
- .side a{display:inline-block;margin:0;padding:8px 13px;border-radius:999px;font-size:13px;white-space:nowrap}
- .side .sfoot{margin:0;border:0;padding:0 0 0 8px;display:flex;gap:12px;border-left:1px solid #ffffff40}
- .side .sfoot a{padding:4px 0;border-radius:0;font-size:12.5px}
  /* Daftar notifikasi: aksi (Buka / Dibaca / Hapus) turun ke baris sendiri pada
     lebar 561–900px sehingga judul & keterangan tidak terjepit jadi kolom sempit,
     dan tombol bisa membungkus bila tidak cukup sebaris (dulu hanya ≤560px). */
@@ -681,20 +674,7 @@ body.adm .ico{background:#f7f2ec;color:#5a4f47;border:1px solid #f0e8e0}
 body.adm .ico:hover{background:#f9edf1;color:#a85c77}
 body.adm .ico.bell.has{background:#f9edf1}
 body.adm .bcount{background:#a85c77}
-/* mobile: sidebar jadi bar ivory (pertahankan aturan lama, samakan warna) */
-@media(max-width:900px){
- body.adm .side{width:100%;max-height:none;position:static;border-radius:18px;padding:10px 12px;
-  display:flex;flex-wrap:wrap;align-items:center;gap:6px;border-right:0;
-  box-shadow:0 8px 24px rgba(64,54,48,.08)}
- body.adm .side .brand{padding:2px 8px 2px 4px;margin:0;border-bottom:0;flex-wrap:nowrap}
- body.adm .side .brand:after{display:none}
- body.adm .slabel{display:none}
- body.adm .side a{display:inline-flex;margin:0;padding:8px 13px;border-radius:999px;font-size:13px;white-space:nowrap}
- body.adm .side a.on{box-shadow:0 6px 14px rgba(168,92,119,.28)}
- body.adm .sfoot{margin:0;border:0;padding:0 0 0 8px;display:flex;gap:10px;border-left:1px solid #e8dccf}
- body.adm .sfoot a{padding:5px 8px;border-radius:999px;font-size:12.5px}
- body.adm .side .sorn{display:none}
-}
+/* mobile: sidebar tidak lagi jadi bar chip — lihat blok DRAWER (Tahap 5) */
 
 /* ---------- Potongan 5: komponen UI (tab, tombol, tabel, chip, note) ---------- */
 /* pemilih periode */
@@ -861,44 +841,16 @@ body.adm .ico.bell.has{background:#f9edf1}
  .flinks{gap:14px}
 }
 
-/* ---------- 4. ADMIN: SIDEBAR JADI CHIP PADAT ----------
-   Sebelumnya 13 menu tersusun vertikal penuh (±700px — satu layar HP habis
-   untuk menu saja, konten baru mulai di layar kedua). Sekarang menyebar jadi
-   chip yang membungkus: semua menu tetap terlihat sekaligus tanpa menggulir,
-   tinggi menyusut drastis. Warna & identitas admin tidak berubah. */
+/* ---------- 4. ADMIN: BAR SAPAAN RINGKAS ----------
+   Pola "sidebar jadi chip" (Tahap 3) sudah DIGANTIKAN oleh DRAWER vertikal —
+   lihat blok "TAHAP 5" di akhir file. Bagian ini hanya menyisakan aturan
+   bar sapaan (topbar) agar tetap ringkas di layar sempit. */
 @media(max-width:900px){
- .side,body.adm .side{display:flex;flex-wrap:wrap;align-items:center;
-  gap:5px;padding:9px 10px;border-radius:18px}
- .side .brand,body.adm .side .brand{flex:1 0 100%;padding:2px 6px 6px;margin:0;
-  border-bottom:0;justify-content:flex-start}
- .side .brand:after{display:none}
- .side .blogo,body.adm .side .blogo{width:28px;height:28px;flex:0 0 28px}
- .side .brand .bname,body.adm .side .brand .bname{font-size:15px;max-width:none}
- .side .brand .bsub,body.adm .side .brand .bsub{display:none}
- .side .slabel,body.adm .side .slabel{display:none}
- .side a,body.adm .side a{display:inline-flex;align-items:center;gap:6px;
-  margin:0;padding:7px 11px;border-radius:999px;font-size:12.5px;
-  font-weight:600;white-space:nowrap;min-height:34px}
- .side a .mico,body.adm .side a .mico{flex:0 0 15px;width:15px;height:15px;opacity:.8}
- .side a .mico svg,body.adm .side a .mico svg{width:15px;height:15px}
- .side .sbadge,body.adm .side .sbadge{margin-left:5px}
- .side .sfoot,body.adm .side .sfoot{flex:1 0 100%;margin:4px 0 0;padding:7px 0 0;
-  display:flex;gap:14px;border-left:0;border-top:1px solid #e8dccf}
- .side .sfoot a,body.adm .side .sfoot a{padding:6px 10px;font-size:12.5px;min-height:34px}
- .side .sorn{display:none}
  /* bar sapaan admin: jangan sampai tombol lonceng terdorong keluar */
  .topbar{padding:13px 15px;gap:10px}
  .topbar .hello{font-size:14px}
  .topbar .hello b{font-size:15.5px}
  .topbar .acts{gap:8px}
-}
-@media(max-width:420px){
- .side a,body.adm .side a{padding:6px 10px;font-size:12px;gap:0}
- /* Layar 360–420px: ikon disembunyikan agar label panjang ("Penukaran &
-    Pengembalian", "Pesanan & Pembayaran") muat dua per baris — tinggi sidebar
-    turun ±30% tanpa menghapus satu pun menu. */
- .side a .mico,body.adm .side a .mico{display:none}
- .side .sfoot a,body.adm .side .sfoot a{gap:0}
 }
 /* Bar sapaan admin dibuat ringkas: sapaan + tanggal menempel, tombol aksi
    tetap sebaris sehingga topbar tidak membengkak jadi 3 baris. */
@@ -908,5 +860,130 @@ body.adm .ico.bell.has{background:#f9edf1}
  .topbar .hello b{font-size:15px}
  .topbar .hello span{font-size:12.5px;flex:1 0 100%}
  .topbar .acts{flex:0 0 auto}
+}
+
+/* =========================================================
+   TAHAP 5 — DRAWER NAVIGASI ADMIN + DASHBOARD MOBILE
+   ---------------------------------------------------------
+   Menggantikan pola "sidebar jadi chip" (Tahap 3) yang berjejer
+   membungkus banyak baris. Berlaku HANYA di layar <=900px;
+   desktop (>=901px) tidak disentuh sama sekali.
+   - Tombol hamburger disisipkan assets/admin.js ke .topbar,
+     overlay & tombol close juga dibuat JS. Bila JS mati, sidebar
+     tetap tampil sebagai panel vertikal biasa (tak ada menu hilang).
+   - Warna memakai identitas floral (ivory/rose/sage/gold) — BUKAN ungu.
+   ========================================================= */
+
+/* elemen buatan JS: sembunyikan secara default, tampilkan hanya di <=900px */
+.adm-burger,.s_close,.sbackdrop{display:none}
+
+@media(max-width:900px){
+ /* ---------- A. TOPBAR: ringkas satu baris + hamburger di kiri ---------- */
+ body.adm .topbar{flex-wrap:nowrap;align-items:center;padding:10px 12px;gap:10px}
+ body.adm .topbar .hello{flex:1 1 auto;min-width:0;font-size:14px;gap:4px 8px}
+ body.adm .topbar .hello b{font-size:15.5px}
+ body.adm .topbar .acts{flex:0 0 auto;gap:8px}
+ /* tombol hamburger — area sentuh 44x44px, warna floral */
+ body.adm .adm-burger{display:inline-flex;flex-direction:column;justify-content:center;
+  align-items:center;gap:5px;width:44px;height:44px;flex:0 0 44px;padding:0;
+  border:1px solid #f0e8e0;border-radius:14px;background:#f7f2ec;cursor:pointer;
+  -webkit-tap-highlight-color:transparent}
+ body.adm .adm-burger span{display:block;width:18px;height:2px;border-radius:2px;
+  background:#a85c77;transition:transform .2s,opacity .2s}
+ body.adm .adm-burger[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+ body.adm .adm-burger[aria-expanded=true] span:nth-child(2){opacity:0}
+ body.adm .adm-burger[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+ /* ---------- B. SIDEBAR = DRAWER VERTIKAL (menyusup dari kiri) ----------
+    Aturan drawer hanya aktif bila body punya kelas .js (dipasang admin.js).
+    Tanpa JavaScript, sidebar tetap tampil sebagai panel vertikal biasa —
+    14 menu tidak pernah hilang. */
+ body.adm.js .side{
+  position:fixed;left:0;top:0;bottom:0;z-index:120;
+  width:290px;max-width:86vw;min-height:0;max-height:none;align-self:auto;
+  display:flex;flex-direction:column;flex-wrap:nowrap;gap:0;
+  padding:0 14px 18px;border-radius:0 26px 26px 0;
+  transform:translateX(-103%);visibility:hidden;
+  transition:transform .28s ease,visibility 0s linear .28s;
+  overflow-y:auto;overscroll-behavior:contain;
+  box-shadow:16px 0 44px rgba(64,54,48,.20)}
+ body.adm.js.navopen .side{transform:translateX(0);visibility:visible;
+  transition:transform .28s ease,visibility 0s}
+
+ /* kepala drawer: brand + garis emas tetap, ruang untuk tombol close */
+ body.adm .side .brand{flex:0 0 auto;padding:20px 48px 14px 4px;margin:0;
+  border-bottom:1px solid #efe4d9;flex-wrap:nowrap;justify-content:flex-start}
+ body.adm .side .blogo{width:34px;height:34px;flex:0 0 34px}
+ body.adm .side .brand .bname{font-size:16px;max-width:none}
+ body.adm .side .brand .bsub{display:block}
+ /* tombol close di pojok kanan atas drawer */
+ body.adm .s_close{display:flex;align-items:center;justify-content:center;
+  position:absolute;top:16px;right:12px;width:40px;height:40px;padding:0;
+  border:1px solid #f0e8e0;border-radius:13px;background:#fff;color:#6b5f57;
+  cursor:pointer;z-index:2;-webkit-tap-highlight-color:transparent}
+ body.adm .s_close:hover{background:#f9edf1;color:#a85c77}
+
+ /* menu vertikal: label grup tampil kembali, item lega & mudah dijari (44px) */
+ body.adm .side .slabel{display:block}
+ body.adm .side a{display:flex;align-items:center;gap:10px;margin:2px 0;
+  padding:11px 12px;border-radius:12px;font-size:14px;font-weight:600;
+  white-space:normal;min-height:44px;line-height:1.3}
+ body.adm .side a .mico{display:inline-flex;flex:0 0 17px;width:17px;height:17px;opacity:.8}
+ body.adm .side a .mico svg{width:17px;height:17px}
+ body.adm .side .sbadge{margin-left:auto}
+ body.adm .side .sfoot{flex:0 0 auto;flex-direction:column;align-items:stretch;
+  gap:2px;margin-top:14px;padding:12px 0 0;border-left:0;border-top:1px solid #efe4d9}
+ body.adm .side .sfoot a{padding:11px 12px;border-radius:12px;font-size:13.5px;min-height:44px}
+ body.adm .side .sorn{display:block;flex:0 0 auto;margin:16px auto 4px}
+
+ /* ---------- C. OVERLAY + kunci gulir halaman di belakang ---------- */
+ body.adm .sbackdrop{display:block;position:fixed;inset:0;z-index:110;
+  background:rgba(64,54,48,.46);opacity:0;visibility:hidden;
+  transition:opacity .28s ease,visibility 0s linear .28s}
+ body.adm.navopen .sbackdrop{opacity:1;visibility:visible;
+  transition:opacity .28s ease,visibility 0s}
+ body.adm.navopen{overflow:hidden}
+
+ /* ---------- D. DASHBOARD & KONTEN: ukuran proporsional ---------- */
+ body.adm .grid2{gap:14px}
+ body.adm .stats{gap:12px}
+ body.adm .pagehead{padding:15px 16px}
+ body.adm .pagehead h2{font-size:22px}
+ body.adm .cardh h3{font-size:16.5px}
+ /* tabel lebih besar agar mudah dibaca — scroll tetap di dalam .tablewrap */
+ body.adm .adtable{font-size:13px}
+ body.adm .adtable thead th{font-size:12px}
+ body.adm .adtable th,body.adm .adtable td{padding:9px 9px}
+ body.adm .adnote{font-size:13px}
+ body.adm .notiflist p{font-size:13px}
+ body.adm .adpp small{font-size:11px}
+ /* tab periode/grafik lebih besar untuk jari */
+ body.adm .gtabs a{padding:8px 13px;font-size:13px}
+}
+@media(min-width:901px){
+ /* pengaman ekstra: overlay tidak pernah tampil di desktop */
+ body.adm .sbackdrop{display:none!important}
+}
+
+/* ---------- E. SANGAT SEMPIT (<=560px): kartu statistik 2 kolom ----------
+   Sebelumnya 8 kartu tersusun 1 kolom penuh → halaman dashboard sangat
+   panjang. Kini 2 kolom vertikal (ikon atas, angka lebar penuh): panjang
+   halaman turun ±45%, angka tidak pernah terpotong. */
+@media(max-width:560px){
+ body.adm .stats,body.adm .stats.vert,body.adm .stats.c5{
+  grid-template-columns:1fr 1fr;gap:10px}
+ body.adm .stats.c5>.st:last-child{grid-column:span 2}
+ body.adm .st{flex-direction:column;align-items:flex-start;gap:8px;
+  padding:13px 13px 12px;border-radius:16px}
+ body.adm .st:before{top:13px;bottom:13px}
+ body.adm .st .chip{width:36px;height:36px;flex:0 0 36px;border-radius:11px;font-size:17px}
+ body.adm .st .chip img{width:20px;height:20px}
+ body.adm .st span{font-size:12px}
+ body.adm .st b{font-size:20px;line-height:1.18;overflow-wrap:break-word}
+ body.adm .stats .stsub{font-size:11px;margin-top:4px}
+ body.adm .pagehead h2{font-size:20px}
+ body.adm .cardh h3{font-size:16px}
+ body.adm .stats{margin-bottom:16px}
+ body.adm .grid2{gap:12px}
 }
 

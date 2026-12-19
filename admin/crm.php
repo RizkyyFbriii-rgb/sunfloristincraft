@@ -90,4 +90,5 @@ adm_head('CRM Pelanggan','crm');?>
  <p class=adnote>🔒 Data pelanggan bersifat <b>privat</b> — hanya ditampilkan untuk keperluan layanan pesanan. Total belanja dihitung dari <b>transaksi valid</b> (terbayar &amp; tidak dibatalkan), sehingga angka loyalitas akurat.</p>
  <?php }?>
 </div>
+<script src="<?=B?>/assets/admin.js"></script>
 <?php adm_foot();

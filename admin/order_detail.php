@@ -179,4 +179,5 @@ adm_head("Pesanan #$id",'orders');?>
  </div>
 </div>
 
+<script src="<?=B?>/assets/admin.js"></script>
 <?php adm_foot();

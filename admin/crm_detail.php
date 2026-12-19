@@ -119,4 +119,5 @@ adm_head('CRM Pelanggan','crm');?>
  <p class=adnote>Tag <b>tak dihitung</b> berarti pesanan belum dibayar/dibatalkan — tidak masuk ke angka belanja pelanggan maupun laporan keuangan.</p>
  <?php }?>
 </div>
+<script src="<?=B?>/assets/admin.js"></script>
 <?php adm_foot();

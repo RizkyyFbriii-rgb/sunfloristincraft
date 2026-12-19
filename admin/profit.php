@@ -205,4 +205,5 @@ adm_head('Laporan Keuntungan','profit');?>
 
 <p class=adnote><?=adm_icon('alert')?> <b>Transparansi angka:</b> seluruh angka berasal dari transaksi valid & catatan pengeluaran nyata. Pembelian stok/inventaris ditampilkan terpisah sebagai informasi dan belum dikurangi dari laba (kas keluar nyata pada periode pembeliannya).</p>
 
+<script src="<?=B?>/assets/admin.js"></script>
 <?php adm_foot();

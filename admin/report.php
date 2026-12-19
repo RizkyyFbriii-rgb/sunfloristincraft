@@ -257,4 +257,5 @@ adm_head('Laporan Pengeluaran','report');?>
 
 <p class=adnote><?=adm_icon('alert')?> <b>Catatan integritas:</b> angka di halaman ini hanya berasal dari catatan pengeluaran yang diketik admin. Ongkos kirim diterima dari pembeli (bukan pengeluaran) dan pesanan batal tidak dicatat sebagai biaya — agar tidak ada angka yang menggelembung.</p>
 
+<script src="<?=B?>/assets/admin.js"></script>
 <?php adm_foot();

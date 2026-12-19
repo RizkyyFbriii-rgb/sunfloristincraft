@@ -208,4 +208,5 @@ adm_head('Pengaturan Toko','settings');?>
 
 <p class=adnote>🔒 Pengaturan disimpan sekali dan dipakai bersama oleh halaman admin &amp; halaman pelanggan sehingga tampilan selalu konsisten.</p>
 
+<script src="<?=B?>/assets/admin.js"></script>
 <?php adm_foot();

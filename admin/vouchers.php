@@ -166,4 +166,5 @@ adm_head('Promo & Diskon','vouchers');?>
  <?php }?>
 </div>
 
+<script src="<?=B?>/assets/admin.js"></script>
 <?php adm_foot();

@@ -89,4 +89,5 @@ adm_head('Notifikasi','notifications');
  </div>
 </div>
 <?php }?>
+<script src="<?=B?>/assets/admin.js"></script>
 <?php adm_foot();
