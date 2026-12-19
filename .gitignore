@@ -1,0 +1,33 @@
+# =============================================================
+# Sunfloristincraft — .gitignore (repositori GitHub PUBLIC)
+# Sumber: Laporan Audit Keamanan Tahap 4
+# =============================================================
+
+# --- WAJIB: kredensial & konfigurasi lokal ---
+config.php
+.env
+*.env
+
+# --- WAJIB: dump / backup database ---
+*.sql
+*.sql.gz
+*.zip
+*.bak
+*.old
+
+# --- WAJIB: data pribadi pelanggan di uploads/ ---
+# (gambar produk 1791*.jpg / 1796*.jpg TETAP ikut repo)
+uploads/ava_*
+uploads/ret_*
+uploads/rev_*
+
+# --- Log & file sementara ---
+*.log
+*.tmp
+.cache/
+Thumbs.db
+.DS_Store
+
+# --- Editor / IDE ---
+.vscode/
+.idea/

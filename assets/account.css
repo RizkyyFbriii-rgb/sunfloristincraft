@@ -1,0 +1,98 @@
+/* =========================================================
+   account.css — halaman auth (masuk/daftar/lupa password),
+   halaman profil pelanggan, polesan tabel & responsif
+   halaman customer.  Dimuat oleh shop_head() di config.php.
+   ========================================================= */
+
+/* ---------------- Halaman auth ---------------- */
+.authwrap{max-width:440px;margin:30px auto 56px}
+.aform{padding:30px 28px!important;border:1px solid #f6e6ee}
+.aform h2{margin:0 0 4px;font-size:24px;font-weight:800;color:#2b2350;letter-spacing:-.01em}
+.aic{display:flex;width:52px;height:52px;align-items:center;justify-content:center;border-radius:16px;
+ background:#fdeef3;font-size:24px;margin-bottom:12px}
+/* logo resmi Sunfloristincraft pada halaman masuk & daftar */
+.abrand{display:flex;align-items:center;gap:13px;margin-bottom:14px}
+.alogo{width:58px;height:58px;flex:0 0 58px;border-radius:17px;background:#fff;border:1px solid #f2e4ec;
+ box-shadow:0 10px 24px #c9507a1f;padding:9px;margin:0}
+.alogo img{width:100%;height:100%;object-fit:contain;display:block}
+.abn{display:flex;flex-direction:column;font-weight:800;font-size:15.5px;color:#2b2350;letter-spacing:.02em;line-height:1.25}
+.abn small{font-weight:500;font-size:10.5px;color:#a294ad;letter-spacing:.1em;text-transform:uppercase;margin-top:4px}
+.asub{margin:0 0 8px;font-size:13px;color:#8a8099;line-height:1.65}
+.alink{color:var(--pink-d);font-weight:600;text-decoration:none}
+.alink:hover{text-decoration:underline}
+.aform label{display:block;font-size:12.5px;font-weight:600;color:#5f5770;margin:14px 0 0}
+.aform label small{font-weight:400;color:#a294ad}
+.aform input{margin:6px 0 0;border-color:#eadfe7;border-radius:12px;padding:12px 14px;font-size:14px}
+.aform input:focus{outline:none;border-color:var(--pink);box-shadow:0 0 0 3px #ee6ea126}
+.aform input:disabled{background:#f7f5fa;color:#8a8099}
+/* tombol lihat/sembunyi password (auth.php & register.php) */
+.pww{position:relative;display:block}
+.pww input{width:100%;padding-right:46px}
+.pwtog{position:absolute;right:7px;top:50%;transform:translateY(-50%);width:34px;height:34px;display:flex;align-items:center;justify-content:center;padding:0;border:0;background:transparent;border-radius:10px;cursor:pointer;font-size:15px;line-height:1;color:#a294ad;transition:background .15s,color .15s}
+.pwtog:hover{background:#f7eff4;color:#5f5770}
+.pwtog.on{background:#fdeff5;color:#e05f92}
+.pwtog:focus-visible{outline:2px solid var(--pink);outline-offset:1px}
+.pwtog svg{display:block;width:17px;height:17px;pointer-events:none}
+.pwtog .i-off{display:none}
+.pwtog.on .i-on{display:none}
+.pwtog.on .i-off{display:block}
+.aform .btn.full{width:100%;margin-top:18px;padding:12px 18px;font-weight:700;font-size:14.5px}
+.alogrow{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px;flex-wrap:wrap}
+.acheck{display:flex;gap:7px;align-items:center;font-size:12.5px;color:#5f5770;font-weight:500!important;margin:0!important}
+.acheck input{margin:0!important;accent-color:var(--pink);width:auto;height:auto;padding:0;border:0}
+.aalt{margin:16px 0 0;font-size:12px;color:#a294ad;text-align:center;line-height:1.8}
+.aform .btn{transition:.15s}
+
+/* ---------------- Halaman profil ---------------- */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.two>label{min-width:0}
+.co-sec>form>label,.afm>form>label{display:block;font-size:12.5px;color:#5f5770;font-weight:600;margin:12px 0 0}
+.co-sec>form>label small,.afm>form>label small{font-weight:400;color:#a294ad}
+.co-sec>form>label input,.co-sec>form>label textarea,
+.afm>form>label input,.afm>form>label textarea{margin:6px 0 0;border-color:#eadfe7;border-radius:12px}
+.co-sec>form>label input:focus,.afm>form>label input:focus,
+.co-sec>form>label textarea:focus,.afm>form>label textarea:focus{outline:none;border-color:var(--pink);box-shadow:0 0 0 3px #ee6ea126}
+.co-sec>form>.frow{margin-top:14px}
+.afbtn{display:flex;gap:9px;margin-top:16px;flex-wrap:wrap;align-items:center}
+.afbtn .btn{margin:0}
+.co-sec .addr{align-items:flex-start}
+.co-sec .addr .aact form{margin:0}
+.co-sec .empty{padding:26px 14px}
+.vrow .btn{width:auto}
+
+/* ---------------- Tabel customer (konsisten) ---------------- */
+.shop table{font-size:13.5px}
+.shop table th{font-size:11.5px;color:#8a8099;text-transform:uppercase;letter-spacing:.05em;font-weight:700;
+ border-bottom:1px solid #ece5f0;padding:11px 12px;white-space:nowrap}
+.shop table td{padding:12px;border-bottom:1px solid #f4eef3;vertical-align:middle;color:#4a4560}
+.shop table tr:last-child td{border-bottom:0}
+.shop table td b{color:#2b2350}
+.shop table td:first-child,.shop table th:first-child{padding-left:4px}
+.shop .num,.shop td.num,.shop th.num{text-align:right;font-variant-numeric:tabular-nums}
+.shop table td:has(.pill),.shop table td:has(.tag){white-space:nowrap}
+
+/* ---------------- Responsif ---------------- */
+@media(max-width:760px){
+ .shop table{font-size:13px}
+ .shop table th{font-size:11px;padding:9px 8px}
+ .shop table td{padding:9px 8px}
+}
+@media(max-width:700px){
+ .grid2{grid-template-columns:1fr}
+ .two{grid-template-columns:1fr}
+ .authwrap{margin:18px auto 40px}
+ .aform{padding:24px 18px!important}
+ .aform h2{font-size:21px}
+ .succ-grid{grid-template-columns:1fr 1fr}
+ .shop .card{padding:16px 14px}
+ .shop .wrap>h2{margin-top:4px}
+ .co-title h2{font-size:21px}
+ .filter{flex-wrap:wrap}
+ .filter input{min-width:0;flex:1 1 100%}
+ .filter select{flex:1 1 auto}
+ .filter .btn{width:100%}
+}
+@media(max-width:480px){
+ .succ-grid{grid-template-columns:1fr}
+ .acts-bar .btn{min-width:100%}
+}
